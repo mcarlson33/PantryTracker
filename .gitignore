@@ -1,0 +1,15 @@
+# Visual Studio cache & build output
+.vs/
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Sensitive configs
+appsettings.*.json
+!appsettings.json
