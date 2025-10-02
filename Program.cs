@@ -1,3 +1,6 @@
+using Microsoft.EntityFrameworkCore;
+using PantryTracker.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -5,6 +8,11 @@ builder.Services.AddRazorPages();
 builder.Services.AddControllers(); // for Web API controllers
 builder.Services.AddEndpointsApiExplorer(); // needed for Swagger
 builder.Services.AddSwaggerGen();
+
+// Configure EF Core with SQL Server (LocalDB or your own connection string)
+builder.Services.AddDbContext<ApplicationDbContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
 
 var app = builder.Build();
 
