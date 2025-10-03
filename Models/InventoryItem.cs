@@ -27,7 +27,7 @@ namespace PantryTracker.Models
         public Category? Category { get; set; }
 
         public DateTime? ExpirationDate { get; set; }
-        public DateTime LastUpdated { get; set; } = DateTime.UtcNow;
+        public DateTime LastUpdated { get; set; } = new DateTime(2025, 01, 01);
     }
 }
 
